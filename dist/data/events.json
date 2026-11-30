@@ -179,35 +179,35 @@
   "platform": null,
   "source": null
 },
-  {
-  "id": "bint-2026-12-01-centralworld-the-world-unfolds",
+{
+  "id": "bint-2026-12-01-centralworld-countdown-press-conference",
   "date": "2026-12-01",
   "end_date": null,
-  "start_time": null,
+  "start_time": "11:00",
   "end_time": null,
   "timezone": "Asia/Bangkok",
   "country": "TH",
   "city": "Bangkok",
   "title": {
-    "en": "The World Unfolds | centralwOrld Bangkok Countdown 2027 Press Conference",
-    "th": "The World Unfolds | งานแถลงข่าว centralwOrld Bangkok Countdown 2027",
-    "zh": "The World Unfolds | centralwOrld曼谷2027跨年倒数新闻发布会"
+    "en": "centralwOrld Bangkok Countdown 2027 Press Conference | Puinoon & Bint",
+    "th": "งานแถลงข่าว centralwOrld Bangkok Countdown 2027 | ปุยนุ่นและบิ๊นท์",
+    "zh": "centralwOrld 曼谷跨年倒数 2027 发布会 | Puinoon 与 Bint"
   },
   "category": "media",
   "venue": {
-    "en": "Eden, Level 1, centralwOrld",
+    "en": "Eden Zone, Level 1, centralwOrld",
     "th": "ลาน Eden ชั้น 1 เซ็นทรัลเวิลด์",
-    "zh": "centralwOrld购物中心1楼Eden广场"
+    "zh": "centralwOrld 购物中心 1 楼 Eden 区"
   },
   "notes": {
-    "en": "This is the press conference for centralwOrld Bangkok Countdown 2027. The official teaser hints at a duo who play a police lieutenant and Mae Kru, pointing to Puinoon and Bint from Khom Khlang. The announcement does not name them, so their appearance remains tentative. The event time and admission arrangements are TBC.",
-    "th": "งานแถลงข่าว centralwOrld Bangkok Countdown 2027 โพสต์ทางการให้คำใบ้ถึงคู่ที่รับบทเป็นหมวดและแม่ครู ซึ่งสื่อถึงปุยนุ่นและบิ๊นท์จากเรื่องข่มขลัง แต่ยังไม่ได้ระบุชื่อทั้งสอง จึงยังรอยืนยันการร่วมงาน ส่วนเวลาและรายละเอียดการเข้าร่วมงานยังไม่ประกาศ",
-    "zh": "这是centralwOrld曼谷2027跨年倒数活动的新闻发布会。官方预告以警官和Mae Kru两个角色为线索，指向《Khom Khlang》的Puinoon与Bint。由于公告未点名，两人是否出席仍待确认。活动时间及入场安排待公布。"
+    "en": "Puinoon and Bint are confirmed for the press conference, themed The World Unfolds. Their individual appearance time has not been announced. The Fan Zone is limited to 280 selected attendees. Check-in and wristband collection run from 08:00 to 10:00, with Fan Zone entry from 10:00 to 10:45. All times are Thailand time.",
+    "th": "ปุยนุ่นและบิ๊นท์ยืนยันเข้าร่วมงานแถลงข่าวธีม The World Unfolds ยังไม่ได้ประกาศเวลาออกงานของทั้งคู่โดยเฉพาะ พื้นที่ Fan Zone สำหรับผู้ได้รับสิทธิ์ 280 คน ยืนยันตัวตนและรับสายรัดข้อมือเวลา 08.00–10.00 น. และเข้าพื้นที่ได้เวลา 10.00–10.45 น. ตามเวลาประเทศไทย",
+    "zh": "Puinoon 与 Bint 已确认出席主题为 The World Unfolds 的发布会，两人的具体出场时间尚未公布。粉丝区仅限280名入选者。08:00至10:00签到并领取腕带，10:00至10:45进入粉丝区。以上均为泰国时间。"
   },
   "access": "tbc",
-  "status": "tentative",
+  "status": "confirmed",
   "platform": null,
-  "source": "https://x.com/centralwOrld"
+  "source": "https://x.com/centralwOrld/status/2126288869381611765"
 },
   {
   "id": "bint-2026-12-02-disney-hexed-special-screening",
