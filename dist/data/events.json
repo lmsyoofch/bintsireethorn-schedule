@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2026-12-12-boya-secret-scent-of-love",
+  "date": "2026-12-12",
+  "end_date": null,
+  "start_time": "16:00",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "BOYA: Secret Scent of Love with PuinoonBint",
+    "th": "BOYA: Secret Scent of Love กับปุยนุ่นและบิ๊นท์",
+    "zh": "BOYA：Secret Scent of Love | Puinoon 与 Bint"
+  },
+  "category": "brand",
+  "venue": {
+    "en": "Venue TBC",
+    "th": "รอประกาศสถานที่",
+    "zh": "活动地点待公布"
+  },
+  "notes": {
+    "en": "BOYA live event with Puinoon and Bint. In-person access is limited to 30 lucky fans: 10 Secret Spell and 20 Secret Moments. The THB 999 campaign set is sold through BOYA’s Shopee shop. Campaign entries close on 30 November 2026. Winners will be announced on 4 December via the BoyaOfficial Facebook page and must confirm by 7 December.",
+    "th": "กิจกรรมไลฟ์ของ BOYA ร่วมกับปุยนุ่นและบิ๊นท์ เปิดให้ผู้โชคดีเข้าร่วมงาน 30 คน แบ่งเป็น Secret Spell 10 คน และ Secret Moments 20 คน เซตกิจกรรมราคา 999 บาท จำหน่ายผ่านร้าน BOYA บน Shopee ร่วมกิจกรรมได้ถึงวันที่ 30 พฤศจิกายน 2569 ประกาศรายชื่อผู้โชคดีวันที่ 4 ธันวาคม ทาง Facebook BoyaOfficial และยืนยันสิทธิ์ภายในวันที่ 7 ธันวาคม",
+    "zh": "BOYA 与 Puinoon 和 Bint 的直播活动。现场仅限30名幸运粉丝参加：Secret Spell 10名，Secret Moments 20名。活动套装售价999泰铢，通过 BOYA 的 Shopee 店铺销售。报名于2026年11月30日截止，中奖名单将于12月4日在 BoyaOfficial Facebook 专页公布，中奖者须于12月7日前确认资格。"
+  },
+  "access": "closed",
+  "status": "confirmed",
+  "platform": null,
+  "source": null
+},
+  {
   "id": "bint-2026-12-04-lee-thorne-instagram-live",
   "date": "2026-12-04",
   "end_date": null,
