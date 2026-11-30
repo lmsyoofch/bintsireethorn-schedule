@@ -93,15 +93,15 @@
   "id": "bint-2026-12-16-taokaenoi-swap-my-life",
   "date": "2026-12-16",
   "end_date": null,
-  "start_time": null,
+  "start_time": "18:00",
   "end_time": null,
   "timezone": "Asia/Bangkok",
   "country": "TH",
   "city": null,
   "title": {
-    "en": "Taokaenoi: Swap My Life, Steal My Heart",
-    "th": "เถ้าแก่น้อย: Swap My Life, Steal My Heart",
-    "zh": "老板仔：心动交换人生"
+    "en": "Taokaenoi × PuinoonBint: Swap My Life, Steal My Heart",
+    "th": "เถ้าแก่น้อย × ปุยนุ่นและบิ๊นท์: Swap My Life, Steal My Heart",
+    "zh": "老板仔 × PuinoonBint：心动交换人生"
   },
   "category": "brand",
   "venue": {
@@ -110,12 +110,12 @@
     "zh": "线上"
   },
   "notes": {
-    "en": "Puinoon and Bint are the expected guests. Taokaenoi has yet to confirm the guest names or announce a start time. The surprise gift pack launches on 30 November 2026.",
-    "th": "คาดว่าปุยนุ่นและบิ๊นท์จะเป็นแขกรับเชิญ เถ้าแก่น้อยยังไม่ยืนยันรายชื่อแขกหรือประกาศเวลาเริ่มไลฟ์ ชุดของขวัญเซอร์ไพรส์เปิดตัววันที่ 30 พฤศจิกายน 2569",
-    "zh": "预计嘉宾为 Puinoon 和 Bint，老板仔尚未确认嘉宾名单或公布直播开始时间。惊喜礼包将于2026年11月30日上线。"
+    "en": "Confirmed livestream with Puinoon and Bint on Taokaenoi’s Tmall and Douyin channels. Starts at 18:00 Thailand time (19:00 in China and Malaysia). Campaign bundles priced at RMB 199, 399 and 499 go on sale on 30 November, with selected fan benefits allocated by lucky draw.",
+    "th": "ยืนยันไลฟ์ร่วมกับปุยนุ่นและบิ๊นท์ผ่านช่องทาง Tmall และ Douyin ของเถ้าแก่น้อย เริ่มเวลา 18.00 น. ตามเวลาประเทศไทย (19.00 น. ตามเวลาจีนและมาเลเซีย) แพ็กเกจราคา 199, 399 และ 499 หยวน เริ่มจำหน่ายวันที่ 30 พฤศจิกายน โดยสิทธิพิเศษบางรายการจะมอบให้ผ่านการสุ่มผู้โชคดี",
+    "zh": "Puinoon 与 Bint 确认参加老板仔在天猫和抖音的直播。泰国时间18:00开播（中国和马来西亚时间19:00）。活动套餐于11月30日开售，售价为199元、399元和499元，部分粉丝福利通过抽奖发放。"
   },
-  "access": "tbc",
-  "status": "tentative",
+  "access": "online",
+  "status": "confirmed",
   "platform": "Tmall / Douyin",
   "source": null
 },
