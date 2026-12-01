@@ -119,7 +119,7 @@
   "platform": null,
   "source": null
 },
-  {
+{
   "id": "bint-2026-12-04-lee-thorne-instagram-live",
   "date": "2026-12-04",
   "end_date": null,
@@ -140,12 +140,12 @@
     "zh": "线上"
   },
   "notes": {
-    "en": "Bint will open Lee Thorne preorders live on her Instagram account, @bintsireethorn. The start time was shared in a fan post.",
-    "th": "บิ๊นท์จะเปิดพรีออเดอร์ Lee Thorne ผ่านไลฟ์ทาง Instagram @bintsireethorn เวลาเริ่มไลฟ์อ้างอิงจากโพสต์ของแฟนคลับ",
-    "zh": "Bint 将在个人 Instagram 账号 @bintsireethorn 直播开启 Lee Thorne 预购。开播时间来自粉丝帖文。"
+    "en": "Bint will open Lee Thorne preorders live on her Instagram account, @bintsireethorn.",
+    "th": "บิ๊นท์จะเปิดพรีออเดอร์ Lee Thorne ผ่านไลฟ์ทาง Instagram @bintsireethorn",
+    "zh": "Bint 将在个人 Instagram 账号 @bintsireethorn 直播开启 Lee Thorne 预购。"
   },
   "access": "public",
-  "status": "tentative",
+  "status": "confirmed",
   "platform": "Instagram Live (@bintsireethorn)",
   "source": "https://x.com/iLoveElonmak"
 },
