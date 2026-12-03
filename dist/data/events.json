@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2026-12-09-khom-khlang-market-place",
+  "date": "2026-12-09",
+  "end_date": null,
+  "start_time": "19:00",
+  "end_time": "20:00",
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": "Bangkok",
+  "title": {
+    "en": "Khom Khlang Market Place: Exclusive Surprise | Puinoon & Bint",
+    "th": "ข่มขลัง Market Place: เอ็กซ์คลูซีฟเซอร์ไพรส์ | ปุยนุ่นและบิ๊นท์",
+    "zh": "Khom Khlang 市集：独家惊喜活动 | Puinoon 与 Bint"
+  },
+  "category": "fan",
+  "venue": {
+    "en": "Hunter Village, Level 2, South Wing, Samyan Mitrtown",
+    "th": "Hunter Village ชั้น 2 ฝั่ง South สามย่านมิตรทาวน์",
+    "zh": "Samyan Mitrtown 南翼 2 楼 Hunter Village"
+  },
+  "notes": {
+    "en": "The market runs from 5 to 10 December, 10:00 to 20:00 daily. Puinoon and Bint appear on 9 December only. The top 20 spenders each receive a 2:1 photo with both artists and a 30-second mini talk. The top spender cut-off is 18:00 on 9 December. Shoppers receive a draw coupon for every THB 1,000 spent on a single receipt, with 20 VIP card albums available as prizes. All times are Thailand time.",
+    "th": "ตลาดจัดวันที่ 5–10 ธันวาคม เวลา 10.00–20.00 น. ทุกวัน ปุยนุ่นและบิ๊นท์ร่วมงานเฉพาะวันที่ 9 ธันวาคม ผู้มียอดซื้อสูงสุด 20 อันดับแรกได้รับสิทธิ์ถ่ายรูป 2:1 กับศิลปินทั้งสองและมินิทอล์ก 30 วินาที ปิดรับยอด Top Spenders วันที่ 9 ธันวาคม เวลา 18.00 น. ทุกยอดซื้อครบ 1,000 บาทต่อใบเสร็จได้รับคูปองลุ้นสมุดสะสมการ์ด VIP จำนวน 20 รางวัล เวลาทั้งหมดเป็นเวลาประเทศไทย",
+    "zh": "市集于12月5日至10日每日10:00至20:00开放。Puinoon 与 Bint 仅于12月9日出席。消费排名前20名每人可与两位艺人拍摄2:1合影并进行30秒交流。消费排名统计于12月9日18:00截止。单张小票每满1,000泰铢可获一张抽奖券，有机会赢取VIP卡册，共20份。以上均为泰国时间。"
+  },
+  "access": "closed",
+  "status": "confirmed",
+  "platform": null,
+  "source": "https://www.instagram.com/starhunter_entertainment/"
+},
+  {
   "id": "bint-2026-12-28-centralworld-the-countdown-unfolds",
   "date": "2026-12-28",
   "end_date": null,
