@@ -88,8 +88,7 @@
   "status": "confirmed",
   "platform": null,
   "source": null
-},
-  {
+{
   "id": "bint-2026-12-04-birthday-merit-making",
   "date": "2026-12-04",
   "end_date": null,
@@ -99,9 +98,9 @@
   "country": "TH",
   "city": null,
   "title": {
-    "en": "Bint Sireethorn’s Birthday Merit-Making",
-    "th": "ทำบุญวันเกิดบิ๊นท์ สิรีธร",
-    "zh": "Bint Sireethorn 生日祈福活动"
+    "en": "🎂 Bint Sireethorn’s Birthday Merit-Making",
+    "th": "🎂 ทำบุญวันเกิดบิ๊นท์ สิรีธร",
+    "zh": "🎂 Bint Sireethorn 生日祈福活动"
   },
   "category": "other",
   "venue": {
@@ -110,9 +109,9 @@
     "zh": "Wat Podthi Thong 寺"
   },
   "notes": {
-    "en": "Bint solo. Fans may support around the event area. No gathering after the event. Gifts are not accepted.",
-    "th": "งานเดี่ยวของบิ๊นท์ แฟน ๆ สามารถให้กำลังใจบริเวณรอบงานได้ ไม่มีรวมพลหลังงานและไม่รับของขวัญ",
-    "zh": "Bint 单人活动。粉丝可在活动区域周边应援。活动结束后不安排集合，也不收礼物。"
+    "en": "Fans are welcome to show their support around the event area. There will be no gathering after the event. Gifts will not be accepted.",
+    "th": "แฟน ๆ สามารถมาให้กำลังใจบริเวณรอบงานได้ ไม่มีการรวมตัวหลังจบงานและไม่รับของขวัญ",
+    "zh": "欢迎粉丝在活动场地周边应援。活动结束后不安排集体见面，不收礼物。"
   },
   "access": "tbc",
   "status": "confirmed",
