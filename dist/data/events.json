@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2027-01-30-singapore-fanmeet",
+  "date": "2027-01-30",
+  "end_date": null,
+  "start_time": "16:00",
+  "end_time": null,
+  "timezone": "Asia/Singapore",
+  "country": "SG",
+  "city": "Singapore",
+  "title": {
+    "en": "PuinoonBint: Love Declassified | 1st Fanmeet in Singapore",
+    "th": "ปุยนุ่นบิ๊นท์: Love Declassified | แฟนมีตครั้งแรกในสิงคโปร์",
+    "zh": "PuinoonBint：Love Declassified｜新加坡首场粉丝见面会"
+  },
+  "category": "fan",
+  "venue": {
+    "en": "GVmax, VivoCity",
+    "th": "GVmax, VivoCity สิงคโปร์",
+    "zh": "新加坡怡丰城（VivoCity）GVmax"
+  },
+  "notes": {
+    "en": "Tickets go on sale via Ticketmelon on 12 December 2026 at 12:00 SGT (11:00 Thailand time). Prices: VVIP Soulmates S$418, VIP Lovers S$298, CAT 1 Flames S$198 and wheelchair space S$108. Photo benefits: 2:1 for VVIP, 2:4 for VIP and 2:8 for CAT 1. Soundcheck is included for VVIP and VIP. Four randomly selected fans will join PuinoonBint on stage for a game. A limited S$128 add-on for a private 30-second fansign is available to VVIP and VIP ticket holders, with in-person gifting allowed. R18: ages 18 and above only. Organiser: Freeplay.",
+    "th": "เปิดขายบัตรผ่าน Ticketmelon วันที่ 12 ธันวาคม 2569 เวลา 12:00 น. ตามเวลาสิงคโปร์ (11:00 น. ตามเวลาไทย) ราคาบัตร: VVIP Soulmates S$418, VIP Lovers S$298, CAT 1 Flames S$198 และพื้นที่สำหรับผู้ใช้รถเข็น S$108 สิทธิ์ถ่ายรูป: VVIP 2:1, VIP 2:4 และ CAT 1 2:8 ผู้ถือบัตร VVIP และ VIP ได้เข้าชมซาวด์เช็ก สุ่มแฟน 4 คนขึ้นเวทีเล่นเกมกับปุยนุ่นบิ๊นท์ ผู้ถือบัตร VVIP และ VIP สามารถซื้อสิทธิ์แฟนไซน์ส่วนตัว 30 วินาทีเพิ่มในราคา S$128 มีจำนวนจำกัดและสามารถมอบของขวัญด้วยตนเองได้ งานเรต R18 สำหรับผู้มีอายุ 18 ปีขึ้นไปเท่านั้น ผู้จัด: Freeplay",
+    "zh": "门票将于2026年12月12日新加坡时间12:00（泰国时间11:00）在 Ticketmelon 开售。票价：VVIP Soulmates S$418、VIP Lovers S$298、CAT 1 Flames S$198、轮椅席位 S$108。合照福利：VVIP 2:1、VIP 2:4、CAT 1 2:8。VVIP 和 VIP 可参加彩排。将随机抽选4位粉丝上台与 PuinoonBint 玩游戏。VVIP 和 VIP 持票人可加购 S$128 的30秒私人签名互动，名额有限，可当面送礼。R18：仅限年满18岁人士入场。主办方：Freeplay。"
+  },
+  "access": "ticketed",
+  "status": "confirmed",
+  "platform": null,
+  "source": "https://www.ticketmelon.com/freeplay/PuinoonBintFMSG"
+},
+  {
   "id": "bint-2026-12-09-khom-khlang-market-place",
   "date": "2026-12-09",
   "end_date": null,
