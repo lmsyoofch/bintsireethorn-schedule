@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2026-12-31-centralworld-bangkok-countdown-2027",
+  "date": "2026-12-31",
+  "end_date": null,
+  "start_time": null,
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": "Bangkok",
+  "title": {
+    "en": "centralwOrld Bangkok Countdown 2027 | Puinoon & Bint",
+    "th": "centralwOrld Bangkok Countdown 2027 | ปุยนุ่นและบิ๊นท์",
+    "zh": "centralwOrld 曼谷跨年倒数 2027｜Puinoon 与 Bint"
+  },
+  "category": "other",
+  "venue": {
+    "en": "centralwOrld, Bangkok",
+    "th": "เซ็นทรัลเวิลด์ กรุงเทพฯ",
+    "zh": "曼谷 centralwOrld"
+  },
+  "notes": {
+    "en": "Puinoon and Bint are listed for the 31 December countdown. Their appearance time has not been announced. Fans are welcome to show their support around the event area. There will be no gathering after the event. Gifts will not be accepted.",
+    "th": "ปุยนุ่นและบิ๊นท์มีกำหนดร่วมงานเคานต์ดาวน์วันที่ 31 ธันวาคม โดยยังไม่ประกาศเวลาออกงานของทั้งคู่ แฟน ๆ สามารถมาให้กำลังใจบริเวณรอบงานได้ ไม่มีการรวมตัวหลังจบงานและไม่รับของขวัญ",
+    "zh": "Puinoon 与 Bint 将参加12月31日的跨年倒数活动，具体亮相时间尚未公布。欢迎粉丝在活动场地周边应援。活动结束后不安排集体见面，也不收礼物。"
+  },
+  "access": "open",
+  "status": "confirmed",
+  "platform": null,
+  "source": null
+},
+  {
   "id": "bint-2027-01-30-singapore-fanmeet",
   "date": "2027-01-30",
   "end_date": null,
