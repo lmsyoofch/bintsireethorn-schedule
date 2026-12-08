@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2027-01-09-hong-kong-fanmeeting",
+  "date": "2027-01-09",
+  "end_date": null,
+  "start_time": null,
+  "end_time": null,
+  "timezone": "Asia/Hong_Kong",
+  "country": "HK",
+  "city": "Hong Kong",
+  "title": {
+    "en": "PuinoonBint: The Final Clue: Love | 1st Fanmeeting in Hong Kong",
+    "th": "ปุยนุ่นบิ๊นท์: The Final Clue: Love | แฟนมีตติ้งครั้งแรกในฮ่องกง",
+    "zh": "PuinoonBint：The Final Clue: Love｜香港首场粉丝见面会"
+  },
+  "category": "fan",
+  "venue": {
+    "en": "Grand Ballroom, Regal Airport Hotel",
+    "th": "ห้องแกรนด์บอลรูม โรงแรม Regal Airport Hotel",
+    "zh": "富豪机场酒店宴会厅"
+  },
+  "notes": {
+    "en": "Puinoon and Bint’s first fanmeeting in Hong Kong. The start time, ticket sale details and fan benefits are to be announced.",
+    "th": "แฟนมีตติ้งครั้งแรกของปุยนุ่นและบิ๊นท์ในฮ่องกง รอประกาศเวลาเริ่มงาน รายละเอียดการจำหน่ายบัตร และสิทธิพิเศษสำหรับแฟน ๆ",
+    "zh": "Puinoon 与 Bint 在香港的首场粉丝见面会。活动开始时间、售票详情及粉丝福利待公布。"
+  },
+  "access": "ticketed",
+  "status": "confirmed",
+  "platform": null,
+  "source": null
+},
+  {
   "id": "bint-2027-04-12-big-camera-egypt-trip",
   "date": "2027-04-12",
   "end_date": "2027-04-19",
