@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2027-04-12-big-camera-egypt-trip",
+  "date": "2027-04-12",
+  "end_date": "2027-04-19",
+  "start_time": null,
+  "end_time": null,
+  "timezone": "Africa/Cairo",
+  "country": "EG",
+  "city": null,
+  "title": {
+    "en": "BIG Camera BIGBONUS: Egypt Photography Trip with Bint",
+    "th": "BIG Camera BIGBONUS: ทริปถ่ายภาพที่อียิปต์กับบิ๊นท์",
+    "zh": "BIG Camera BIGBONUS：与 Bint 同游埃及摄影之旅"
+  },
+  "category": "brand",
+  "venue": {
+    "en": "Egypt (itinerary TBC)",
+    "th": "ประเทศอียิปต์ (รอยืนยันกำหนดการเดินทาง)",
+    "zh": "埃及（行程待确认）"
+  },
+  "notes": {
+    "en": "Exclusive photography trip with Bint Sireethorn for BIG Camera BIGBONUS lucky draw winners. The programme includes fashion and landscape photography workshops and a travel video workshop. The campaign ends on 15 January 2027 and the lucky draw is scheduled for 8 February 2027. The promotion advertises 15 prizes.",
+    "th": "ทริปถ่ายภาพสุดพิเศษกับบิ๊นท์ สิรีธร สำหรับผู้โชคดีจากแคมเปญ BIG Camera BIGBONUS มีกิจกรรมเวิร์กช็อปถ่ายภาพแฟชั่น ถ่ายภาพทิวทัศน์ และทำวิดีโอท่องเที่ยว แคมเปญสิ้นสุดวันที่ 15 มกราคม 2570 และกำหนดจับรางวัลวันที่ 8 กุมภาพันธ์ 2570 โดยแคมเปญระบุว่ามี 15 รางวัล",
+    "zh": "BIG Camera BIGBONUS 抽奖得主将与 Bint Sireethorn 一同参加埃及摄影之旅。活动包括时尚摄影、风光摄影和旅行视频工作坊。推广活动于2027年1月15日结束，抽奖定于2027年2月8日举行。活动宣传共设15份奖品。"
+  },
+  "access": "closed",
+  "status": "confirmed",
+  "platform": null,
+  "source": null
+},
+  {
   "id": "bint-2026-12-31-centralworld-bangkok-countdown-2027",
   "date": "2026-12-31",
   "end_date": null,
