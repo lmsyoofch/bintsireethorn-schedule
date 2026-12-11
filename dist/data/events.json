@@ -1,4 +1,34 @@
 [
+  {
+  "id": "bint-2026-12-18-unseen-puinoon-bint",
+  "date": "2026-12-18",
+  "end_date": null,
+  "start_time": "22:30",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "UNSEEN | Puinoon & Bint",
+    "th": "UNSEEN ศึกชิงบัลลังก์ผู้หยั่งรู้ | ปุยนุ่นและบิ๊นท์",
+    "zh": "UNSEEN｜Puinoon 与 Bint"
+  },
+  "category": "media",
+  "venue": {
+    "en": "TV broadcast on Channel 3",
+    "th": "ออกอากาศทางช่อง 3",
+    "zh": "泰国第3频道播出"
+  },
+  "notes": {
+    "en": "Puinoon and Bint appear as guests on UNSEEN. The episode airs on Channel 3 at 22:30 Thailand time (23:30 Malaysia time). The uncut version is available exclusively on WeTV.",
+    "th": "ปุยนุ่นและบิ๊นท์ร่วมเป็นแขกรับเชิญในรายการ UNSEEN ศึกชิงบัลลังก์ผู้หยั่งรู้ ออกอากาศทางช่อง 3 เวลา 22:30 น. ตามเวลาไทย (23:30 น. ตามเวลามาเลเซีย) รับชมเวอร์ชัน UNCUT ได้ทาง WeTV เท่านั้น",
+    "zh": "Puinoon 与 Bint 担任 UNSEEN 节目嘉宾。本集于泰国时间22:30（马来西亚时间23:30）在泰国第3频道播出。未删减版仅在 WeTV 播出。"
+  },
+  "access": "open",
+  "status": "confirmed",
+  "platform": "Channel 3 / WeTV (uncut)",
+  "source": null
+},
 {
   "id": "bint-mae-mao-amarin-tv-puinoon-bint",
   "date": "2026-12-13",
