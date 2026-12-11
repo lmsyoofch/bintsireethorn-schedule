@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-mae-mao-amarin-tv-puinoon-bint",
+  "date": null,
+  "end_date": null,
+  "start_time": "13:00",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "Mae Mao (แม๊…เม้าท์) | Puinoon & Bint",
+    "th": "แม๊…เม้าท์ ยังไงไหนเล่าซิ | ปุยนุ่นและบิ๊นท์",
+    "zh": "Mae Mao（แม๊…เม้าท์）｜Puinoon 与 Bint"
+  },
+  "category": "media",
+  "venue": {
+    "en": "TV broadcast on Amarin TV HD Channel 34",
+    "th": "ออกอากาศทางอมรินทร์ทีวี เอชดี ช่อง 34",
+    "zh": "Amarin TV HD 34 频道播出"
+  },
+  "notes": {
+    "en": "Puinoon and Bint appear on Mae Mao. The programme usually airs on Sundays at 13:00 Thailand time (14:00 Malaysia time). The air date for their episode is TBC.",
+    "th": "ปุยนุ่นและบิ๊นท์ร่วมรายการแม๊…เม้าท์ ยังไงไหนเล่าซิ รายการออกอากาศตามผังปกติทุกวันอาทิตย์ เวลา 13:00 น. ตามเวลาไทย (14:00 น. ตามเวลามาเลเซีย) รอยืนยันวันออกอากาศของตอนนี้",
+    "zh": "Puinoon 与 Bint 亮相 Mae Mao。节目通常于每周日泰国时间13:00（马来西亚时间14:00）播出。本集播出日期待确认。"
+  },
+  "access": "open",
+  "status": "tentative",
+  "platform": "Amarin TV HD Channel 34",
+  "source": null
+},
+  {
   "id": "bint-2026-12-11-who-is-my-chef",
   "date": "2026-12-11",
   "end_date": null,
