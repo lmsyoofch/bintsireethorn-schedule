@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2026-12-12-shopee-1212-live",
+  "date": "2026-12-12",
+  "end_date": null,
+  "start_time": "00:00",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "Shopee 12.12 Live | Bint Sireethorn",
+    "th": "Shopee Live 12.12 ซุปตาร์พาช้อป | บิ๊นท์ สิรีธร",
+    "zh": "Shopee 12.12 直播｜Bint Sireethorn"
+  },
+  "category": "livestream",
+  "venue": {
+    "en": "Online via Shopee Live Thailand",
+    "th": "ออนไลน์ทาง Shopee Live ประเทศไทย",
+    "zh": "泰国 Shopee Live 线上直播"
+  },
+  "notes": {
+    "en": "Bint’s solo livestream for the Shopee 12.12 campaign starts at midnight in Thailand, at the start of 12 December (01:00 Malaysia time). The end time was not announced.",
+    "th": "ไลฟ์เดี่ยวของบิ๊นท์ในแคมเปญ Shopee 12.12 เริ่มเวลา 00:00 น. ของวันที่ 12 ธันวาคม ตามเวลาไทย (01:00 น. ตามเวลามาเลเซีย) ยังไม่ประกาศเวลาสิ้นสุด",
+    "zh": "Bint 的 Shopee 12.12 单人直播于12月12日泰国时间00:00（马来西亚时间01:00）开始。结束时间尚未公布。"
+  },
+  "access": "open",
+  "status": "confirmed",
+  "platform": "Shopee Live Thailand",
+  "source": "https://shopee.co.th/BintMissInter-live"
+},
+  {
   "id": "bint-2026-12-18-unseen-puinoon-bint",
   "date": "2026-12-18",
   "end_date": null,
