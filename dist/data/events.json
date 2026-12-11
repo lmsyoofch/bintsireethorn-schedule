@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2026-12-11-who-is-my-chef",
+  "date": "2026-12-11",
+  "end_date": null,
+  "start_time": "20:15",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "Who Is My Chef? | Puinoon & Bint",
+    "th": "Who Is My Chef โต๊ะนี้มีจอง | ปุยนุ่นและบิ๊นท์",
+    "zh": "Who Is My Chef?｜Puinoon 与 Bint"
+  },
+  "category": "media",
+  "venue": {
+    "en": "TV broadcast on Workpoint 23",
+    "th": "ออกอากาศทางช่องเวิร์คพอยท์ 23",
+    "zh": "Workpoint 23 电视播出"
+  },
+  "notes": {
+    "en": "Puinoon and Bint appear as guests and try to identify the real chef. The episode airs at 20:15 Thailand time (21:15 Malaysia time). Episode hashtag: #โต๊ะนี้มีจองxปุยนุ่นบิ๊นท์",
+    "th": "ปุยนุ่นและบิ๊นท์ร่วมเป็นแขกรับเชิญในภารกิจจับผิดเชฟ ออกอากาศเวลา 20:15 น. ตามเวลาไทย (21:15 น. ตามเวลามาเลเซีย) แฮชแท็ก: #โต๊ะนี้มีจองxปุยนุ่นบิ๊นท์",
+    "zh": "Puinoon 与 Bint 担任节目嘉宾，挑战找出真正的厨师。节目于泰国时间20:15（马来西亚时间21:15）播出。节目话题：#โต๊ะนี้มีจองxปุยนุ่นบิ๊นท์"
+  },
+  "access": "open",
+  "status": "confirmed",
+  "platform": "Workpoint 23",
+  "source": null
+},
+  {
   "id": "bint-2027-01-09-hong-kong-fanmeeting",
   "date": "2027-01-09",
   "end_date": null,
