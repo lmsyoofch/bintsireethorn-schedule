@@ -20,12 +20,12 @@
     "zh": "Amarin TV HD 34 频道播出"
   },
   "notes": {
-    "en": "The episode date is TBC. 13 December is a placeholder. The programme normally airs on Sundays at 13:00 Thailand time (14:00 Malaysia time).",
-    "th": "วันออกอากาศของตอนปุยนุ่นและบิ๊นท์ยังไม่ยืนยัน วันที่ 13 ธันวาคมเป็นวันที่ระบุไว้ชั่วคราว รายการออกอากาศตามผังปกติทุกวันอาทิตย์ เวลา 13:00 น. ตามเวลาไทย (14:00 น. ตามเวลามาเลเซีย)",
-    "zh": "Puinoon 与 Bint 这一集的播出日期待确认，12月13日为暂定日期。节目通常于每周日泰国时间13:00（马来西亚时间14:00）播出。"
+    "en": "Puinoon and Bint appear as guests on Mae Mao. The episode airs at 13:00 Thailand time (14:00 Malaysia time).",
+    "th": "ปุยนุ่นและบิ๊นท์ร่วมเป็นแขกรับเชิญในรายการแม๊…เม้าท์ ยังไงไหนเล่าซิ ออกอากาศเวลา 13:00 น. ตามเวลาไทย (14:00 น. ตามเวลามาเลเซีย)",
+    "zh": "Puinoon 与 Bint 担任 Mae Mao 节目嘉宾。本集于泰国时间13:00（马来西亚时间14:00）播出。"
   },
   "access": "open",
-  "status": "tentative",
+  "status": "confirmed",
   "platform": "Amarin TV HD Channel 34",
   "source": null
 },
