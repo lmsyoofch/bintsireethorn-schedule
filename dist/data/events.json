@@ -603,26 +603,26 @@
   "id": "bint-2026-12-13-waowao-special-memory",
   "date": "2026-12-13",
   "end_date": null,
-  "start_time": null,
+  "start_time": "12:00",
   "end_time": null,
   "timezone": "Asia/Bangkok",
   "country": "TH",
   "city": "Bangkok",
   "title": {
     "en": "WAOWAO: PuinoonBint Special Memory",
-    "th": "WAOWAO: PuinoonBint Special Memory | ปุยนุ่นและบิ๊นท์",
-    "zh": "WAOWAO：PuinoonBint Special Memory 特别回忆活动"
+    "th": "WAOWAO: ปุยนุ่นบิ๊นท์ Special Memory",
+    "zh": "WAOWAO：PuinoonBint 特别回忆"
   },
   "category": "brand",
   "venue": {
-    "en": "Bangkok, venue TBC",
-    "th": "กรุงเทพฯ รอประกาศสถานที่",
-    "zh": "曼谷，具体地点待公布"
+    "en": "Bangkok, exact venue TBC",
+    "th": "กรุงเทพฯ รอยืนยันสถานที่จัดงาน",
+    "zh": "曼谷，具体场地待确认"
   },
   "notes": {
-    "en": "WAOWAO brand event featuring Puinoon and Bint. The poster does not specify the event time or exact venue. Package sales opened on 17 November 2026 at 12:00 Thailand time. Premium and video call packages were offered through Google Forms. Lucky Set A and B were offered through WAOWAO LAB on Shopee.",
-    "th": "กิจกรรมแบรนด์ WAOWAO ร่วมกับปุยนุ่นและบิ๊นท์ โปสเตอร์ไม่ได้ระบุเวลาจัดงานหรือสถานที่จัดงานที่แน่นอน เปิดขายแพ็กเกจวันที่ 17 พฤศจิกายน 2569 เวลา 12.00 น. ตามเวลาประเทศไทย แพ็กเกจ Premium และ VDO Call จำหน่ายผ่าน Google Forms ส่วน Lucky Set A และ B จำหน่ายผ่านร้าน WAOWAO LAB บน Shopee",
-    "zh": "WAOWAO 品牌活动，由 Puinoon 与 Bint 共同参与。海报未注明活动时间或具体场地。套装于2026年11月17日泰国时间12:00开售。Premium 套装和视频通话套装通过 Google Forms 发售，Lucky Set A 和 B 通过 Shopee 的 WAOWAO LAB 店铺发售。"
+    "en": "Private WAOWAO event with Puinoon and Bint. Starts at 12:00 Thailand time (13:00 Malaysia time). Sales opened on 17 November 2026 at 12:00 Thailand time.",
+    "th": "กิจกรรมปิดของ WAOWAO กับปุยนุ่นและบิ๊นท์ เริ่มเวลา 12:00 น. ตามเวลาไทย (13:00 น. ตามเวลามาเลเซีย) เปิดขายเมื่อวันที่ 17 พฤศจิกายน 2569 เวลา 12:00 น. ตามเวลาไทย",
+    "zh": "WAOWAO 与 Puinoon 和 Bint 举办的非公开活动。泰国时间12:00（马来西亚时间13:00）开始。活动于2026年11月17日泰国时间12:00开售。"
   },
   "access": "closed",
   "status": "confirmed",
