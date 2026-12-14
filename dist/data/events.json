@@ -273,8 +273,8 @@
   "id": "bint-2026-12-28-the-countdown-unfolds",
   "date": "2026-12-28",
   "end_date": null,
-  "start_time": null,
-  "end_time": null,
+  "start_time": "19:00",
+  "end_time": "20:00",
   "timezone": "Asia/Bangkok",
   "country": "TH",
   "city": "Bangkok",
@@ -285,19 +285,19 @@
   },
   "category": "media",
   "venue": {
-    "en": "centralwOrld, Bangkok",
-    "th": "เซ็นทรัลเวิลด์ กรุงเทพฯ",
-    "zh": "曼谷 centralwOrld"
+    "en": "Stage Outdoor Square C, centralwOrld, Bangkok",
+    "th": "เวที Outdoor Square C เซ็นทรัลเวิลด์ กรุงเทพฯ",
+    "zh": "曼谷 centralwOrld 户外广场 C 舞台"
   },
   "notes": {
-    "en": "Puinoon and Bint are scheduled to appear together at The Countdown Unfolds. Their appearance time is TBC. Fans are welcome to show their support around the event area. There will be no gathering afterwards and gifts will not be accepted. This is a separate event from the 31 December countdown.",
-    "th": "ปุยนุ่นและบิ๊นท์มีกำหนดร่วมงาน The Countdown Unfolds โดยยังไม่ประกาศเวลาออกงาน แฟน ๆ สามารถมาให้กำลังใจบริเวณรอบงานได้ ไม่มีการรวมตัวหลังจบงานและไม่รับของขวัญ งานนี้เป็นคนละงานกับงานเคานต์ดาวน์วันที่ 31 ธันวาคม",
-    "zh": "Puinoon 与 Bint 将一同出席 The Countdown Unfolds，具体亮相时间待公布。欢迎粉丝在活动场地周边应援。活动结束后不安排集体见面，也不收礼物。本活动与12月31日的跨年倒数活动分开举行。"
+    "en": "Puinoon and Bint are on the 28 December line-up for The Countdown Unfolds. The published programme runs from 19:00 to 20:00 Thailand time (20:00 to 21:00 Malaysia time). Fans are welcome to show their support around the event area. There will be no gathering afterwards and gifts will not be accepted.",
+    "th": "ปุยนุ่นและบิ๊นท์ร่วมงาน The Countdown Unfolds วันที่ 28 ธันวาคม กำหนดการระบุเวลา 19:00 ถึง 20:00 น. ตามเวลาไทย (20:00 ถึง 21:00 น. ตามเวลามาเลเซีย) แฟน ๆ สามารถมาให้กำลังใจบริเวณรอบงานได้ ไม่มีการรวมตัวหลังจบงานและไม่รับของขวัญ",
+    "zh": "Puinoon 与 Bint 将参加12月28日的 The Countdown Unfolds。公布的活动时段为泰国时间19:00至20:00（马来西亚时间20:00至21:00）。欢迎粉丝在活动场地周边应援。活动结束后不安排集体见面，也不收礼物。"
   },
   "access": "tbc",
   "status": "confirmed",
   "platform": null,
-  "source": null
+  "source": "https://x.com/centralwOrld"
 },
 {
   "id": "bint-2026-12-27-the-spicy-of-bint",
