@@ -1,4 +1,34 @@
 [
+  {
+  "id": "bint-2026-12-15-d-nee-tiktok-live",
+  "date": "2026-12-15",
+  "end_date": null,
+  "start_time": "20:00",
+  "end_time": "21:00",
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "D-nee TikTok Live | Bint Sireethorn",
+    "th": "D-nee TikTok Live | บิ๊นท์ สิรีธร",
+    "zh": "D-nee TikTok 直播｜Bint Sireethorn"
+  },
+  "category": "brand",
+  "venue": {
+    "en": "Online via TikTok LIVE (@bintsireethorn)",
+    "th": "ออนไลน์ทาง TikTok LIVE (@bintsireethorn)",
+    "zh": "TikTok 线上直播（@bintsireethorn）"
+  },
+  "notes": {
+    "en": "Bint hosts a solo D-nee livestream featuring special promotions on her TikTok account. The livestream runs from 20:00 to 21:00 Thailand time (21:00 to 22:00 Malaysia time).",
+    "th": "บิ๊นท์ไลฟ์เดี่ยวกับ D-nee พร้อมโปรโมชันพิเศษทาง TikTok @bintsireethorn เวลา 20:00 ถึง 21:00 น. ตามเวลาไทย (21:00 ถึง 22:00 น. ตามเวลามาเลเซีย)",
+    "zh": "Bint 将在个人 TikTok 账号 @bintsireethorn 举行 D-nee 单人直播并带来特别优惠。直播时间为泰国时间20:00至21:00（马来西亚时间21:00至22:00）。"
+  },
+  "access": "open",
+  "status": "confirmed",
+  "platform": "TikTok LIVE",
+  "source": "https://www.tiktok.com/@bintsireethorn/live"
+},
 {
   "id": "bint-2026-12-12-shopee-1212-live",
   "date": "2026-12-12",
