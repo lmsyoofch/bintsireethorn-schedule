@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2027-01-20-scoopify-vanilla",
+  "date": "2027-01-20",
+  "end_date": null,
+  "start_time": null,
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": "Bangkok",
+  "title": {
+    "en": "Scoopify Vanilla With Bint",
+    "th": "Scoopify Vanilla With Bint | บิ๊นท์ สิรีธร",
+    "zh": "Scoopify Vanilla With Bint｜Bint 香草主题活动"
+  },
+  "category": "fan",
+  "venue": {
+    "en": "Bangkok, exact venue TBC",
+    "th": "กรุงเทพฯ (รอประกาศสถานที่)",
+    "zh": "曼谷（具体地点待公布）"
+  },
+  "notes": {
+    "en": "Tickets go on sale on 18 December 2026 at 12:00 Bangkok time (13:00 MYT). VIP: THB 15,990 (30 places). VDC: THB 5,900 (10 places). Event start time TBC.",
+    "th": "เปิดขายบัตรวันที่ 18 ธันวาคม 2569 เวลา 12:00 น. ตามเวลาไทย (13:00 น. ตามเวลามาเลเซีย) VIP 15,990 บาท (30 สิทธิ์) และ VDC 5,900 บาท (10 สิทธิ์) ยังไม่ประกาศเวลาเริ่มงาน",
+    "zh": "2026年12月18日曼谷时间12:00（马来西亚时间13:00）开售。VIP 15,990泰铢（30个名额）；VDC 5,900泰铢（10个名额）。活动开始时间待公布。"
+  },
+  "access": "ticketed",
+  "status": "confirmed",
+  "platform": null,
+  "source": "https://ticket-summer-vibe.summervibe.workers.dev/"
+},
+  {
   "id": "bint-2026-12-15-d-nee-tiktok-live",
   "date": "2026-12-15",
   "end_date": null,
