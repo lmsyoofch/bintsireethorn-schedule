@@ -1,5 +1,35 @@
 [
   {
+  "id": "bint-2026-12-17-happy-noz-harbin-trip-campaign",
+  "date": "2026-12-17",
+  "end_date": "2026-12-30",
+  "start_time": "10:00",
+  "end_time": "15:00",
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "Happy Noz × Bint | Exclusive Harbin Trip Campaign",
+    "th": "Happy Noz × บิ๊นท์ | แคมเปญ Exclusive Harbin Trip",
+    "zh": "Happy Noz × Bint｜哈尔滨专属旅行活动"
+  },
+  "category": "brand",
+  "venue": {
+    "en": "Online via Happy Noz",
+    "th": "ออนไลน์ผ่านช่องทางของ Happy Noz",
+    "zh": "通过 Happy Noz 线上渠道参与"
+  },
+  "notes": {
+    "en": "Happy Noz campaign for a five-day, three-night trip to Harbin, China with Bint. The poster lists a minimum qualifying purchase of THB 59,999 and says qualification is not by lucky draw. Additional benefits vary by rank within the Top 30. Campaign opens on 17 December at 10:00 and closes on 30 December at 15:00. Official results are scheduled for 30 December at 17:00. All campaign times are Thailand time. The travel dates have not been announced.",
+    "th": "แคมเปญ Happy Noz สำหรับทริปฮาร์บิน ประเทศจีน 5 วัน 3 คืนกับบิ๊นท์ โปสเตอร์ระบุยอดซื้อขั้นต่ำ 59,999 บาทเพื่อรับสิทธิ์โดยไม่ต้องลุ้น สิทธิพิเศษเพิ่มเติมของ Top 30 แตกต่างกันตามอันดับ เริ่มแคมเปญวันที่ 17 ธันวาคม เวลา 10:00 น. และสิ้นสุดวันที่ 30 ธันวาคม เวลา 15:00 น. ประกาศผลอย่างเป็นทางการวันที่ 30 ธันวาคม เวลา 17:00 น. ทุกเวลาเป็นเวลาไทย ยังไม่ประกาศวันเดินทาง",
+    "zh": "Happy Noz 推出与 Bint 同游中国哈尔滨的五天三晚旅行活动。海报注明最低消费为59,999泰铢，资格无需抽签。前30名按排名享有不同的额外福利。活动于12月17日10:00开始，12月30日15:00结束，官方结果定于12月30日17:00公布。以上均为泰国时间。旅行日期尚未公布。"
+  },
+  "access": "open",
+  "status": "confirmed",
+  "platform": "Happy Noz website / LINE OA",
+  "source": "https://www.happynoz.co.th"
+},
+  {
   "id": "bint-2027-01-20-scoopify-vanilla",
   "date": "2027-01-20",
   "end_date": null,
