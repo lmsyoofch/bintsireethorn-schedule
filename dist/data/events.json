@@ -1,4 +1,34 @@
 [ 
+  {
+  "id": "puinoonbint-rainbow-elephant-taobao-live-2027-01-06",
+  "date": "2027-01-06",
+  "end_date": "2027-01-06",
+  "start_time": "20:00",
+  "end_time": "21:00",
+  "timezone": "Asia/Shanghai",
+  "country": "CN",
+  "city": null,
+  "title": {
+    "en": "RainbowElephant × PuinoonBint: 2027 New Year Livestream",
+    "th": "RainbowElephant × ปุยนุ่นบิ๊นท์: ไลฟ์รับปีใหม่ 2027",
+    "zh": "RainbowElephant彩虹小象 × PuinoonBint：2027羊年首播"
+  },
+  "category": "brand",
+  "venue": {
+    "en": "Online · Taobao Live",
+    "th": "ออนไลน์ · Taobao Live",
+    "zh": "线上 · 淘宝直播"
+  },
+  "notes": {
+    "en": "Search for RainbowElephant彩虹小象 on Taobao. Puinoon and Bint will join the livestream for interactive games. The giveaway is separate and runs on Weibo.",
+    "th": "ค้นหา RainbowElephant彩虹小象 บน Taobao ปุยนุ่นและบิ๊นท์จะร่วมเล่นเกมในไลฟ์ ส่วนกิจกรรมแจกของรางวัลจัดแยกบน Weibo",
+    "zh": "在淘宝搜索 RainbowElephant彩虹小象。Puinoon 与 Bint 将在直播间参与互动游戏。抽奖活动另在微博举行。"
+  },
+  "access": "online",
+  "status": "confirmed",
+  "platform": "Taobao Live",
+  "source": "https://x.com/PuinoonBint"
+},
 {
   "id": "bint-happy-noz-harbin-trip",
   "date": "2027-01-15",
