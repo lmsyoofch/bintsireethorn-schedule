@@ -1,5 +1,35 @@
 [ 
   {
+  "id": "puinoonbint-tpop-stage-2026-12-24",
+  "date": "2026-12-24",
+  "end_date": "2026-12-24",
+  "start_time": "21:45",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "Puinoon & Bint on T-POP Stage presented by PEPSI",
+    "th": "ปุยนุ่นและบิ๊นท์ ในรายการ T-POP Stage presented by PEPSI",
+    "zh": "Puinoon 和 Bint 亮相 T-POP Stage presented by PEPSI"
+  },
+  "category": "media",
+  "venue": {
+    "en": "TV broadcast",
+    "th": "ออกอากาศทางโทรทัศน์",
+    "zh": "电视播出"
+  },
+  "notes": {
+    "en": "Puinoon and Bint are featured in the episode. The programme starts at 21:45 Thailand time (22:45 Malaysia time). Their exact segment time was not announced.",
+    "th": "ปุยนุ่นและบิ๊นท์ร่วมรายการในตอนนี้ รายการเริ่มเวลา 21:45 น. ตามเวลาประเทศไทย (22:45 น. ตามเวลามาเลเซีย) ยังไม่ได้ระบุเวลาที่ทั้งคู่จะออกอากาศ",
+    "zh": "Puinoon 和 Bint 将亮相本期节目。节目于泰国时间 21:45（马来西亚时间 22:45）开始，二人的具体出场时间尚未公布。"
+  },
+  "access": "public",
+  "status": "confirmed",
+  "platform": null,
+  "source": null
+},
+  {
   "id": "puinoonbint-rainbow-elephant-taobao-live-2027-01-06",
   "date": "2027-01-06",
   "end_date": "2027-01-06",
