@@ -429,9 +429,9 @@
   "country": "TH",
   "city": "Bangkok",
   "title": {
-    "en": "The Countdown Unfolds | centralwOrld Bangkok Countdown 2027 | Puinoon & Bint",
-    "th": "The Countdown Unfolds | centralwOrld Bangkok Countdown 2027 | ปุยนุ่นและบิ๊นท์",
-    "zh": "The Countdown Unfolds｜centralwOrld 曼谷跨年倒数 2027｜Puinoon 与 Bint"
+    "en": "The Countdown Unfolds: 10 Days Before centralwOrld Bangkok Countdown 2027 Concert | Bint & Puinoon",
+    "th": "The Countdown Unfolds: 10 วันก่อนคอนเสิร์ต centralwOrld Bangkok Countdown 2027 | บิ๊นท์และปุยนุ่น",
+    "zh": "The Countdown Unfolds：centralwOrld 曼谷跨年倒数 2027 演唱会前 10 天｜Bint 与 Puinoon"
   },
   "category": "media",
   "venue": {
@@ -444,7 +444,7 @@
     "th": "ปุยนุ่นและบิ๊นท์ร่วมงาน The Countdown Unfolds วันที่ 28 ธันวาคม กำหนดการระบุเวลา 19:00 ถึง 20:00 น. ตามเวลาไทย (20:00 ถึง 21:00 น. ตามเวลามาเลเซีย) แฟน ๆ สามารถมาให้กำลังใจบริเวณรอบงานได้ ไม่มีการรวมตัวหลังจบงานและไม่รับของขวัญ",
     "zh": "Puinoon 与 Bint 将参加12月28日的 The Countdown Unfolds。公布的活动时段为泰国时间19:00至20:00（马来西亚时间20:00至21:00）。欢迎粉丝在活动场地周边应援。活动结束后不安排集体见面，也不收礼物。"
   },
-  "access": "tbc",
+  "access": "public",
   "status": "confirmed",
   "platform": null,
   "source": "https://x.com/centralwOrld"
