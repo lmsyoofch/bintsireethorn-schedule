@@ -1,5 +1,35 @@
 [ 
   {
+  "id": "bint-2027-02-13-feel-fun-run-meet",
+  "date": "2027-02-13",
+  "end_date": null,
+  "start_time": "05:00",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": "Bangkok",
+  "title": {
+    "en": "Feel Fun Run Meet 2027 | Bint Sireethorn",
+    "th": "Feel Fun Run Meet 2027 | บิ๊นท์ สิรีธร",
+    "zh": "Feel Fun Run Meet 2027｜Bint Sireethorn"
+  },
+  "category": "other",
+  "venue": {
+    "en": "Wachirabenchathat Park (Rot Fai Park), Bangkok",
+    "th": "สวนวชิรเบญจทัศ (สวนรถไฟ) กรุงเทพฯ",
+    "zh": "曼谷 Wachirabenchathat 公园（火车公园）"
+  },
+  "notes": {
+    "en": "Bint Sireethorn is confirmed on the event line-up. The event starts at 05:00 Thailand time (06:00 Malaysia time). Bint’s appearance time and the event end time have not been announced. The event offers 3 km, 5 km and 10 km runs. Access to the activity areas requires registration through Race Roster.",
+    "th": "ยืนยันบิ๊นท์ สิรีธร ร่วมงาน งานเริ่มเวลา 05:00 น. ตามเวลาไทย (06:00 น. ตามเวลามาเลเซีย) ยังไม่ประกาศเวลาออกงานของบิ๊นท์และเวลาสิ้นสุดงาน มีระยะวิ่ง 3, 5 และ 10 กิโลเมตร ต้องลงทะเบียนผ่าน Race Roster เพื่อเข้าพื้นที่กิจกรรม",
+    "zh": "Bint Sireethorn 已确认出席。活动于泰国时间 05:00（马来西亚时间 06:00）开始。Bint 的具体出场时间及活动结束时间尚未公布。活动设有 3 公里、5 公里和 10 公里赛程，进入活动区须通过 Race Roster 报名。"
+  },
+  "access": "ticketed",
+  "status": "confirmed",
+  "platform": null,
+  "source": "https://raceroster.com/events/2027/164976/feel-fun-run-meet"
+},
+  {
   "id": "puinoonbint-tpop-stage-2026-12-24",
   "date": "2026-12-24",
   "end_date": "2026-12-24",
