@@ -1,35 +1,5 @@
 [ 
   {
-  "id": "bint-aumaum-market-16-puinoon-bint",
-  "date": null,
-  "end_date": null,
-  "start_time": null,
-  "end_time": null,
-  "timezone": "Asia/Bangkok",
-  "country": "TH",
-  "city": null,
-  "title": {
-    "en": "AumAum Market 16 | Bint & Puinoon",
-    "th": "ตลาด AumAum ครั้งที่ 16 | บิ๊นท์และปุยนุ่น",
-    "zh": "第16届 AumAum 市集｜Bint 与 Puinoon"
-  },
-  "category": "other",
-  "venue": {
-    "en": "Venue TBC",
-    "th": "รอยืนยันสถานที่",
-    "zh": "地点待确认"
-  },
-  "notes": {
-    "en": "A TikTok clip mentions Bint and Puinoon returning for AumAum’s 16th edition. Their appearance date, time and venue are unconfirmed.",
-    "th": "คลิป TikTok ระบุว่าบิ๊นท์และปุยนุ่นจะกลับมาร่วมงาน AumAum ครั้งที่ 16 ยังไม่ยืนยันวัน เวลา และสถานที่ที่ทั้งคู่จะร่วมงาน",
-    "zh": "一段 TikTok 短片提到 Bint 与 Puinoon 将回归第16届 AumAum 市集。两人的亮相日期、时间和地点尚未确认。"
-  },
-  "access": "tbc",
-  "status": "tentative",
-  "platform": null,
-  "source": null
-},
-  {
   "id": "bint-2027-02-13-feel-fun-run-meet",
   "date": "2027-02-13",
   "end_date": null,
