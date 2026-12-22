@@ -1,5 +1,35 @@
 [ 
   {
+  "id": "bint-2026-12-23-centralworld-christmas-day-out",
+  "date": "2026-12-23",
+  "end_date": null,
+  "start_time": "11:30",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "Christmas Day Out with Puinoon & Bint | centralwOrld",
+    "th": "Christmas Day Out กับปุยนุ่นและบิ๊นท์ | centralwOrld",
+    "zh": "与 Puinoon 和 Bint 共度圣诞｜centralwOrld"
+  },
+  "category": "media",
+  "venue": {
+    "en": "Online via centralwOrld’s official channels",
+    "th": "ออนไลน์ทางช่องทางอย่างเป็นทางการของ centralwOrld",
+    "zh": "centralwOrld 官方线上渠道"
+  },
+  "notes": {
+    "en": "centralwOrld releases Christmas Day Out with Puinoon & Bint as part of Disney and Pixar’s A Celebration of Wonders. The content goes online at 11:30 Thailand time (12:30 Malaysia time). #CTWACelebrationOfWonders2027",
+    "th": "centralwOrld เผยแพร่คอนเทนต์ Christmas Day Out กับปุยนุ่นและบิ๊นท์ ในแคมเปญ Disney และ Pixar: A Celebration of Wonders เวลา 11:30 น. ตามเวลาไทย (12:30 น. ตามเวลามาเลเซีย) #CTWACelebrationOfWonders2027",
+    "zh": "centralwOrld 将上线《与 Puinoon 和 Bint 共度圣诞》，这是迪士尼与皮克斯 A Celebration of Wonders 活动的一部分。内容于泰国时间 11:30（马来西亚时间 12:30）上线。#CTWACelebrationOfWonders2027"
+  },
+  "access": "online",
+  "status": "confirmed",
+  "platform": "centralwOrld official online channels",
+  "source": "https://x.com/centralwOrld"
+},
+  {
   "id": "bint-aumaum-market-16-puinoon-bint",
   "date": "2026-12-31",
   "end_date": null,
