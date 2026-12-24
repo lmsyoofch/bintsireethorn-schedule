@@ -1,5 +1,40 @@
 [ 
   {
+  "id": "bint-2027-01-01-unwrap-the-first-moment-party",
+  "date": "2027-01-01",
+  "end_date": null,
+  "start_time": "18:00",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": "Nonthaburi",
+  "title": {
+    "en": "Unwrap the First Moment Party 2027 | Puinoon & Bint",
+    "th": "Unwrap the First Moment Party 2027 | ปุยนุ่นและบิ๊นท์",
+    "zh": "Unwrap the First Moment Party 2027｜Puinoon 与 Bint"
+  },
+  "category": "brand",
+  "venue": {
+    "en": "MCC Hall, Level 4, The Mall Lifestore Ngamwongwan",
+    "th": "MCC Hall ชั้น 4 เดอะมอลล์ไลฟ์สโตร์ งามวงศ์วาน",
+    "zh": "The Mall Lifestore Ngamwongwan 4 楼 MCC Hall"
+  },
+  "notes": {
+    "en": "Puinoon and Bint’s session starts at 18:00 Thailand time (19:00 Malaysia time). M Card members can claim a place for the artist activity through the M Card app. Places are limited and subject to the organiser’s terms for 1 January. The announcement does not specify an end time or general admission arrangements.",
+    "th": "กิจกรรมของปุยนุ่นและบิ๊นท์เริ่มเวลา 18:00 น. ตามเวลาไทย (19:00 น. ตามเวลามาเลเซีย) สมาชิก M Card รับสิทธิ์ร่วมกิจกรรมกับศิลปินผ่านแอป M Card ได้ โดยมีจำนวนจำกัดและเป็นไปตามเงื่อนไขของผู้จัดสำหรับวันที่ 1 มกราคม ประกาศยังไม่ระบุเวลาสิ้นสุดหรือรายละเอียดการเข้าชมทั่วไป",
+    "zh": "Puinoon 与 Bint 的活动于泰国时间 18:00（马来西亚时间 19:00）开始。M Card 会员可通过 M Card 应用领取艺人互动活动名额。名额有限，须遵守主办方于 1 月 1 日适用的条款。公告未说明结束时间或一般观众入场安排。"
+  },
+  "access": "tbc",
+  "access_label": {
+    "en": "Artist activity: M Card app redemption",
+    "th": "กิจกรรมกับศิลปิน: รับสิทธิ์ผ่านแอป M Card",
+    "zh": "艺人互动：通过 M Card 应用领取资格"
+  },
+  "status": "confirmed",
+  "platform": null,
+  "source": "https://x.com/TheMallThailand"
+},
+  {
   "id": "bint-2026-12-23-centralworld-christmas-day-out",
   "date": "2026-12-23",
   "end_date": null,
