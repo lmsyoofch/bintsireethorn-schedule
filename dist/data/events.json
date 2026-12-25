@@ -1,5 +1,40 @@
 [ 
   {
+  "id": "bint-2027-01-05-aura-rich-lucky-fans",
+  "date": "2027-01-05",
+  "end_date": null,
+  "start_time": "17:00",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": null,
+  "title": {
+    "en": "Aura Rich 50 Lucky Fans: New Products & Presenters Launch | Puinoon & Bint",
+    "th": "Aura Rich 50 Lucky Fans: เปิดตัวผลิตภัณฑ์และพรีเซนเตอร์ใหม่ | ปุยนุ่นและบิ๊นท์",
+    "zh": "Aura Rich 50 Lucky Fans：新品及代言人发布会｜Puinoon 与 Bint"
+  },
+  "category": "brand",
+  "venue": {
+    "en": "EightEight Studio",
+    "th": "EightEight Studio",
+    "zh": "EightEight Studio"
+  },
+  "notes": {
+    "en": "Thailand time: check-in at 16:00, launch at 17:00 and livestream from 19:00 to 20:00. Malaysia time: 17:00, 18:00 and 20:00 to 21:00 respectively. The livestream platform and event end time were not announced.\n\nIn-person access is limited to the first 50 buyers who successfully pay for the THB 3,900 Exclusive Set and receive confirmation. One set grants one place, limited to one per person. Thai and international fans are eligible. Order via LINE @aurathailand (https://lin.ee/wsadrG3) from 26 December 2026 at 08:00 to 31 December at 23:59 Thailand time or until all places are claimed. Collect the products in person at the event.\n\nBenefits include a 2:1 photo with Puinoon and Bint, a gift from the artists, an Aura Rich bag, a blanket, one photo booth print, on-site livestream viewing, a DIY activity and refreshments.",
+    "th": "เวลาไทย: ลงทะเบียน 16:00 น. เริ่มงานเปิดตัว 17:00 น. และไลฟ์ 19:00 ถึง 20:00 น. ตรงกับเวลามาเลเซีย 17:00 น., 18:00 น. และ 20:00 ถึง 21:00 น. ตามลำดับ ยังไม่ประกาศช่องทางไลฟ์และเวลาสิ้นสุดงาน\n\nจำกัด 50 คนแรกที่ชำระค่า Exclusive Set ราคา 3,900 บาทสำเร็จและได้รับการยืนยันสิทธิ์ 1 เซตต่อ 1 สิทธิ์ จำกัด 1 สิทธิ์ต่อคน แฟนไทยและต่างชาติเข้าร่วมได้ สั่งผ่าน LINE @aurathailand (https://lin.ee/wsadrG3) ตั้งแต่ 26 ธันวาคม 2569 เวลา 08:00 น. ถึง 31 ธันวาคม เวลา 23:59 น. ตามเวลาไทย หรือจนกว่าสิทธิ์จะเต็ม รับสินค้าด้วยตนเองภายในงาน\n\nสิทธิพิเศษ: ถ่ายภาพ 2:1 กับปุยนุ่นและบิ๊นท์ รับของที่ระลึกจากศิลปิน กระเป๋า Aura Rich ผ้าห่ม รูปจากโฟโต้บูธ 1 ภาพ ชมไลฟ์ในงาน กิจกรรม DIY และอาหารว่างพร้อมเครื่องดื่ม",
+    "zh": "泰国时间：16:00 签到，17:00 发布会开始，19:00 至 20:00 直播。马来西亚时间分别为 17:00、18:00 及 20:00 至 21:00。直播平台和活动结束时间尚未公布。\n\n现场名额限前 50 位成功支付 3,900 泰铢购买 Exclusive Set 并收到资格确认的粉丝。一套对应一个名额，每人限一个，泰国及海外粉丝均可参加。通过 LINE @aurathailand（https://lin.ee/wsadrG3）订购，泰国时间 2026 年 12 月 26 日 08:00 开放，至 12 月 31 日 23:59 或额满为止。商品须本人到场领取。\n\n福利包括与 Puinoon 和 Bint 的 2:1 合影、艺人赠礼、Aura Rich 专属包、毛毯、拍照亭照片一张、现场观看直播、DIY 活动及茶点饮品。"
+  },
+  "access": "ticketed",
+  "access_label": {
+    "en": "First 50 confirmed Exclusive Set buyers",
+    "th": "ผู้ซื้อ Exclusive Set ที่ได้รับการยืนยัน 50 คนแรก",
+    "zh": "限前 50 位获确认的套装买家"
+  },
+  "status": "confirmed",
+  "platform": null,
+  "source": "https://x.com/ceo_aurarich"
+},
+  {
   "id": "bint-2027-01-01-unwrap-the-first-moment-party",
   "date": "2027-01-01",
   "end_date": null,
