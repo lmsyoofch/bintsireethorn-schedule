@@ -1,5 +1,40 @@
 [ 
   {
+  "id": "bint-2027-01-07-kate-jellyfish-in-the-moonlight",
+  "date": "2027-01-07",
+  "end_date": null,
+  "start_time": "15:30",
+  "end_time": null,
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": "Samut Prakan",
+  "title": {
+    "en": "KATE Jellyfish in the Moonlight | Puinoon & Bint",
+    "th": "KATE Jellyfish in the Moonlight | ปุยนุ่นและบิ๊นท์",
+    "zh": "KATE Jellyfish in the Moonlight｜Puinoon 与 Bint"
+  },
+  "category": "brand",
+  "venue": {
+    "en": "EVEANDBOY at Mega Bangna",
+    "th": "EVEANDBOY เมกา บางนา",
+    "zh": "Mega Bangna 的 EVEANDBOY"
+  },
+  "notes": {
+    "en": "The first 50 qualifying customers get a 2:1 digital photo and a chat with Puinoon and Bint, with one minute total per fan. Spend at least THB 1,000 on KATE products on one receipt, including at least one KATE Jelly Gloss Lasting.\n\n7 January, Thailand time: 10:00 queue tickets and shopping begin; 13:30 to 14:30 eligibility verification; 15:30 photo and chat session (16:30 Malaysia time). Bring your original Thai ID card, ThaiD Realtime or passport to collect your queue ticket and show the same ID with the ticket at verification. One queue ticket per person. Missing the verification window forfeits your place.",
+    "th": "ลูกค้า 50 คนแรกที่ทำตามเงื่อนไขได้รับสิทธิ์ถ่ายภาพดิจิทัล 2:1 และพูดคุยกับปุยนุ่นและบิ๊นท์ รวม 1 นาทีต่อคน ซื้อสินค้า KATE ครบ 1,000 บาทในใบเสร็จเดียว โดยมี KATE Jelly Gloss Lasting อย่างน้อย 1 ชิ้น\n\n7 มกราคม ตามเวลาไทย: 10:00 น. เริ่มรับบัตรคิวและซื้อสินค้า; 13:30 ถึง 14:30 น. ยืนยันสิทธิ์; 15:30 น. ถ่ายภาพและพูดคุย (16:30 น. ตามเวลามาเลเซีย) ใช้บัตรประชาชนตัวจริง ThaiD Realtime หรือหนังสือเดินทางเพื่อรับบัตรคิว และแสดงเอกสารเดิมพร้อมบัตรคิวตอนยืนยันสิทธิ์ จำกัด 1 บัตรคิวต่อคน หากไม่ยืนยันภายในเวลาที่กำหนดถือว่าสละสิทธิ์",
+    "zh": "前 50 位符合条件的顾客可与 Puinoon 和 Bint 拍摄 2:1 数码合影并交流，每人共 1 分钟。单张小票购买 KATE 商品满 1,000 泰铢，且须包含至少一件 KATE Jelly Gloss Lasting。\n\n1 月 7 日泰国时间：10:00 开始领号及购物；13:30 至 14:30 核验资格；15:30 开始合影及交流（马来西亚时间 16:30）。领号时须出示泰国身份证原件、ThaiD Realtime 或护照，核验时须出示同一证件及号码牌。每人限领一个号码，逾时未核验视为放弃资格。"
+  },
+  "access": "ticketed",
+  "access_label": {
+    "en": "First 50 qualifying shoppers",
+    "th": "ลูกค้า 50 คนแรกที่ทำตามเงื่อนไข",
+    "zh": "限前 50 位符合条件的顾客"
+  },
+  "status": "confirmed",
+  "platform": null,
+  "source": "https://www.instagram.com/eveandboy/"
+},
+  {
   "id": "bint-2027-01-05-aura-rich-lucky-fans",
   "date": "2027-01-05",
   "end_date": null,
