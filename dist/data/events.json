@@ -1,5 +1,40 @@
 [ 
   {
+  "id": "bint-2027-01-23-puinoon-bint-new-year-signing",
+  "date": "2027-01-23",
+  "end_date": null,
+  "start_time": null,
+  "end_time": null,
+  "timezone": "Asia/Shanghai",
+  "country": "CN",
+  "city": null,
+  "title": {
+    "en": "New Year Rendezvous | Puinoon & Bint Fansign",
+    "th": "นัดพบรับปีใหม่ | งานแจกลายเซ็นปุยนุ่นและบิ๊นท์",
+    "zh": "新年之约｜Puinoon & Bint 签售会"
+  },
+  "category": "other",
+  "venue": {
+    "en": "China (city and venue TBA)",
+    "th": "ประเทศจีน (ยังไม่ประกาศเมืองและสถานที่)",
+    "zh": "中国（城市及场地待公布）"
+  },
+  "notes": {
+    "en": "A ticketed fansign with Puinoon and Bint. The poster marks the event as non-public and gives no start time. Ticket tiers: VIP CNY 1,688, A CNY 1,188 and B CNY 688. All tiers include a meet and greet, a signed poster, an official photocard and a hi-touch. Group photo benefits vary by tier: VIP 2:1, A 2:5 and B 2:10.",
+    "th": "งานแจกลายเซ็นปุยนุ่นและบิ๊นท์สำหรับผู้มีบัตร ไม่เปิดให้บุคคลทั่วไปเข้าร่วม และยังไม่ประกาศเวลาเริ่มงาน บัตร VIP 1,688 หยวน บัตร A 1,188 หยวน และบัตร B 688 หยวน บัตรทุกประเภทได้ร่วมมีตแอนด์กรีต รับโปสเตอร์พร้อมลายเซ็นและโฟโต้การ์ดทางการ รวมถึงร่วมไฮทัช สิทธิ์ถ่ายภาพตามประเภทบัตร: VIP 2:1, A 2:5 และ B 2:10",
+    "zh": "Puinoon 与 Bint 的非公开签售会，须持票参加，开始时间待公布。票价：VIP 1,688 元、A 档 1,188 元、B 档 688 元。各档均含见面会、亲签海报、官方小卡及击掌。合影权益：VIP 2:1、A 档 2:5、B 档 2:10。"
+  },
+  "access": "ticketed",
+  "access_label": {
+    "en": "Ticket holders only",
+    "th": "เฉพาะผู้มีบัตร",
+    "zh": "仅限持票者"
+  },
+  "status": "confirmed",
+  "platform": null,
+  "source": null
+},
+  {
   "id": "bint-2027-01-07-kate-jellyfish-in-the-moonlight",
   "date": "2027-01-07",
   "end_date": null,
