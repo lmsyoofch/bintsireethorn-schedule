@@ -1,5 +1,35 @@
 [ 
   {
+  "id": "bint-2027-02-13-hidden-message-candle-workshop",
+  "date": "2027-02-13",
+  "end_date": null,
+  "start_time": null,
+  "end_time": null,
+  "timezone": null,
+  "country": null,
+  "city": null,
+  "title": {
+    "en": "Hidden-Message Candle Workshop | Guest Line-up TBC",
+    "th": "เวิร์กช็อปเทียนซ่อนข้อความ | รอยืนยันรายชื่อศิลปิน",
+    "zh": "隐藏讯息蜡烛工作坊｜嘉宾待确认"
+  },
+  "category": "fan",
+  "venue": {
+    "en": "Venue TBC",
+    "th": "รอยืนยันสถานที่",
+    "zh": "场地待确认"
+  },
+  "notes": {
+    "en": "OCEAN STAR Entertainment announced a Valentine's candle workshop for Saturday, 13 February 2027. The teaser does not name the guests, so Puinoon and Bint’s participation is unconfirmed. Teased benefits: a two-minute talk, a 2:1 selfie, a signed 2:1 Polaroid, a 2:1 photo and a hi-touch. Time, venue and booking details are TBC. #SoulmateMysteryandCandleWorkshop",
+    "th": "OCEAN STAR Entertainment ประกาศจัดเวิร์กช็อปเทียนต้อนรับวาเลนไทน์ในวันเสาร์ที่ 13 กุมภาพันธ์ 2027 ทีเซอร์ยังไม่เปิดเผยรายชื่อศิลปิน จึงยังไม่ยืนยันว่าปุยนุ่นและบิ๊นท์จะเข้าร่วม สิทธิพิเศษที่เผยในทีเซอร์: พูดคุย 2 นาที เซลฟี่ 2:1 โพลารอยด์พร้อมลายเซ็น 2:1 ถ่ายภาพ 2:1 และไฮทัช รอประกาศเวลา สถานที่ และรายละเอียดการจอง #SoulmateMysteryandCandleWorkshop",
+    "zh": "OCEAN STAR Entertainment 宣布将于 2027 年 2 月 13 日（星期六）举办情人节蜡烛工作坊。预告未公布嘉宾名单，Puinoon 与 Bint 是否出席尚未确认。预告福利包括 2 分钟交流、2:1 自拍、2:1 签名拍立得、2:1 合影及击掌。时间、地点及报名详情待公布。#SoulmateMysteryandCandleWorkshop"
+  },
+  "access": "tbc",
+  "status": "tentative",
+  "platform": null,
+  "source": "https://x.com/OCEANSTAR_Ent"
+},
+  {
   "id": "bint-2026-12-19-shanghai-fanmeeting",
   "date": "2026-12-19",
   "end_date": null,
