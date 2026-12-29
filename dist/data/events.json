@@ -1,5 +1,35 @@
 [ 
   {
+  "id": "bint-2026-12-19-shanghai-fanmeeting",
+  "date": "2026-12-19",
+  "end_date": null,
+  "start_time": null,
+  "end_time": null,
+  "timezone": "Asia/Shanghai",
+  "country": "CN",
+  "city": "Shanghai",
+  "title": {
+    "en": "Puinoon & Bint Shanghai Fanmeeting",
+    "th": "งานแฟนมีตปุยนุ่นและบิ๊นท์ที่เซี่ยงไฮ้",
+    "zh": "Puinoon & Bint 上海见面会"
+  },
+  "category": "fan",
+  "venue": {
+    "en": "Shanghai, China",
+    "th": "เซี่ยงไฮ้ ประเทศจีน",
+    "zh": "中国上海"
+  },
+  "notes": {
+    "en": "The original 19 December session did not take place. The organiser announced a postponement until further notice and full refunds through the original ticketing channels.",
+    "th": "งานรอบเดิมวันที่ 19 ธันวาคมไม่ได้จัดขึ้น ผู้จัดประกาศเลื่อนงานออกไปจนกว่าจะมีประกาศเพิ่มเติมและคืนเงินเต็มจำนวนผ่านช่องทางจำหน่ายบัตรเดิม",
+    "zh": "原定于 12 月 19 日举行的场次未举行。主办方宣布延期，后续安排另行通知，并通过原购票渠道全额退款。"
+  },
+  "access": "ticketed",
+  "status": "cancelled",
+  "platform": null,
+  "source": "https://x.com/hcfoo/status/2129817010976764269"
+},
+  {
   "id": "bint-2027-01-23-puinoon-bint-new-year-signing",
   "date": "2027-01-23",
   "end_date": null,
