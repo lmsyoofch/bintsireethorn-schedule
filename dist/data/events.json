@@ -623,7 +623,7 @@
   "id": "bint-2026-12-31-centralworld-bangkok-countdown-2027",
   "date": "2026-12-31",
   "end_date": null,
-  "start_time": "20:00",
+  "start_time": "19:00",
   "end_time": null,
   "timezone": "Asia/Bangkok",
   "country": "TH",
@@ -640,14 +640,19 @@
     "zh": "曼谷 centralwOrld"
   },
   "notes": {
-    "en": "Puinoon and Bint are listed for the 31 December countdown. The event starts at 20:00 Thailand time (21:00 Malaysia time). Their exact stage time and the event end time are unconfirmed. Fans are welcome to show their support around the event area. There will be no gathering after the event and gifts will not be accepted.",
-    "th": "ปุยนุ่นและบิ๊นท์มีกำหนดร่วมงานเคานต์ดาวน์วันที่ 31 ธันวาคม งานเริ่มเวลา 20:00 น. ตามเวลาไทย (21:00 น. ตามเวลามาเลเซีย) ยังไม่ยืนยันเวลาขึ้นเวทีของทั้งคู่และเวลาสิ้นสุดงาน แฟน ๆ สามารถมาให้กำลังใจบริเวณรอบงานได้ ไม่มีการรวมตัวหลังจบงานและไม่รับของขวัญ",
-    "zh": "Puinoon 与 Bint 将参加12月31日的跨年倒数活动。活动于泰国时间20:00（马来西亚时间21:00）开始，两人的具体登台时间及活动结束时间尚未确认。欢迎粉丝在活动场地周边应援。活动结束后不安排集体见面，也不收礼物。"
+    "en": "Puinoon and Bint join Opal Suchata (Miss World 2025) for A Crowning Moment in Chapter 04: The Unexpected. The schedule lists 19:00 Thailand time (20:00 Malaysia time) for Puinoon and Bint. Their exact stage time has not been specified by the organiser. The main show starts at 18:00 and the countdown ceremony starts at 23:55, both Thailand time (19:00 and 00:55 on 1 January in Malaysia). Free entry with Central X registration: https://central-x.app.link/ctw-quo50ztw. The event livestream is scheduled on centralwOrld’s Facebook and YouTube from 17:30 to 00:30 Thailand time (18:30 to 01:30 Malaysia time). Fans are welcome to show support around the event area. There will be no gathering afterwards and gifts will not be accepted.",
+    "th": "ปุยนุ่นและบิ๊นท์ร่วมกับโอปอล สุชาตา (Miss World 2025) ในช่วง A Crowning Moment ของ Chapter 04: The Unexpected ตารางระบุเวลา 19:00 น. ตามเวลาไทย (20:00 น. ตามเวลามาเลเซีย) สำหรับปุยนุ่นและบิ๊นท์ แต่ประกาศของผู้จัดไม่ได้ระบุเวลาขึ้นเวทีของทั้งคู่ การแสดงหลักเริ่ม 18:00 น. และพิธีนับถอยหลังเริ่ม 23:55 น. ตามเวลาไทย (19:00 น. และ 00:55 น. ของวันที่ 1 มกราคม ตามเวลามาเลเซีย) เข้าฟรีโดยลงทะเบียนผ่าน Central X: https://central-x.app.link/ctw-quo50ztw ถ่ายทอดสดทาง Facebook และ YouTube ของ centralwOrld เวลา 17:30 ถึง 00:30 น. ตามเวลาไทย (18:30 ถึง 01:30 น. ตามเวลามาเลเซีย) แฟน ๆ สามารถมาให้กำลังใจบริเวณรอบงานได้ ไม่มีการรวมตัวหลังจบงานและไม่รับของขวัญ",
+    "zh": "Puinoon 与 Bint 将携手 2025 年世界小姐 Opal Suchata，亮相第四章「The Unexpected」的特别环节「A Crowning Moment」。日程列出 Puinoon 与 Bint 的时间为泰国时间 19:00（马来西亚时间 20:00）。主办方公告未注明两人的具体登台时间。主秀于泰国时间 18:00 开始，跨年倒数仪式于 23:55 开始（马来西亚时间 19:00 及 1 月 1 日 00:55）。免费入场，须通过 Central X 登记：https://central-x.app.link/ctw-quo50ztw。centralwOrld 的 Facebook 和 YouTube 计划于泰国时间 17:30 至次日 00:30 直播（马来西亚时间 18:30 至次日 01:30）。欢迎粉丝在活动场地周边应援。活动结束后不安排集体见面，也不收礼物。"
   },
   "access": "open",
+  "access_label": {
+    "en": "Free entry with registration",
+    "th": "เข้าฟรีโดยลงทะเบียน",
+    "zh": "免费入场，须登记"
+  },
   "status": "confirmed",
   "platform": null,
-  "source": null
+  "source": "https://www.centralpattana.co.th/en/shopping/shopping-update/event/1666/thailand-bangkok-countdown-2027"
 },
   {
   "id": "bint-2027-01-30-singapore-fanmeet",
