@@ -33,28 +33,28 @@
   "id": "bint-2027-02-13-hidden-message-candle-workshop",
   "date": "2027-02-13",
   "end_date": null,
-  "start_time": null,
-  "end_time": null,
-  "timezone": null,
-  "country": null,
-  "city": null,
+  "start_time": "15:00",
+  "end_time": "19:00",
+  "timezone": "Asia/Bangkok",
+  "country": "TH",
+  "city": "Bangkok",
   "title": {
-    "en": "Hidden-Message Candle Workshop | Puinoon & Bint",
-    "th": "เวิร์กช็อปเทียนซ่อนข้อความ | ปุยนุ่นและบิ๊นท์",
-    "zh": "隐藏讯息蜡烛工作坊｜Puinoon 与 Bint"
+    "en": "Soulmate Mystery | Hidden-Message Candle Workshop with Puinoon & Bint",
+    "th": "Soulmate Mystery | เวิร์กช็อปเทียนซ่อนข้อความกับปุยนุ่นและบิ๊นท์",
+    "zh": "Soulmate Mystery｜Puinoon 与 Bint 的隐藏讯息蜡烛工作坊"
   },
   "category": "fan",
   "venue": {
-    "en": "Venue TBC",
-    "th": "รอยืนยันสถานที่",
-    "zh": "场地待确认"
+    "en": "Bangkok (venue TBC)",
+    "th": "กรุงเทพฯ (สถานที่รอประกาศ)",
+    "zh": "曼谷（具体场地待公布）"
   },
   "notes": {
-    "en": "A Valentine’s candle workshop with Puinoon and Bint on Saturday, 13 February 2027. Teased benefits: a two-minute talk, a 2:1 selfie, a signed 2:1 Polaroid, a 2:1 photo and a hi-touch. Time, venue and booking details are TBC. #SoulmateMysteryandCandleWorkshop",
-    "th": "เวิร์กช็อปเทียนต้อนรับวาเลนไทน์กับปุยนุ่นและบิ๊นท์ในวันเสาร์ที่ 13 กุมภาพันธ์ 2027 สิทธิพิเศษที่เผยในทีเซอร์: พูดคุย 2 นาที เซลฟี่ 2:1 โพลารอยด์พร้อมลายเซ็น 2:1 ถ่ายภาพ 2:1 และไฮทัช รอประกาศเวลา สถานที่ และรายละเอียดการจอง #SoulmateMysteryandCandleWorkshop",
-    "zh": "2027 年 2 月 13 日（星期六）与 Puinoon 和 Bint 一起参加情人节蜡烛工作坊。预告福利包括 2 分钟交流、2:1 自拍、2:1 签名拍立得、2:1 合影及击掌。时间、地点及报名详情待公布。#SoulmateMysteryandCandleWorkshop"
+    "en": "In-person Soulmate package: THB 26,999, limited to 30 seats. Includes the candle workshop, 2:1 photo, 2:1 selfie, signed 2:1 Polaroid, hi-touch, a two-minute exclusive talk and eligibility to bid in the auctions. Separate video call package: THB 5,999, limited to 10 slots, for a two-minute call with Puinoon and Bint. English or Chinese interpretation is available on request. The poster does not list the video call time or ticket sale details. #SoulmateMysteryandCandleWorkshop",
+    "th": "แพ็กเกจดวงใจคู่บุญสำหรับเข้าร่วมงาน ราคา 26,999 บาท จำกัด 30 ที่นั่ง รวมเวิร์กช็อปเทียน ถ่ายภาพ 2:1 เซลฟี่ 2:1 โพลารอยด์พร้อมลายเซ็น 2:1 ไฮทัช พูดคุยพิเศษ 2 นาที และสิทธิ์เข้าร่วมประมูล แพ็กเกจวิดีโอคอลแยก ราคา 5,999 บาท จำกัด 10 สิทธิ์ คุยกับปุยนุ่นและบิ๊นท์ 2 นาที มีล่ามภาษาอังกฤษหรือจีนตามคำขอ โปสเตอร์ยังไม่ระบุเวลาวิดีโอคอลหรือรายละเอียดการขายบัตร #SoulmateMysteryandCandleWorkshop",
+    "zh": "线下 Soulmate 套餐为 26,999 泰铢，限 30 席。包含蜡烛工作坊、2:1 合影、2:1 自拍、2:1 签名拍立得、击掌、两分钟专属交流及竞拍资格。另有 5,999 泰铢的视频通话套餐，限 10 个名额，可与 Puinoon 和 Bint 通话两分钟，可按需申请英语或中文口译。海报未公布视频通话时间或售票详情。#SoulmateMysteryandCandleWorkshop"
   },
-  "access": "tbc",
+  "access": "ticketed",
   "status": "confirmed",
   "platform": null,
   "source": "https://x.com/OCEANSTAR_Ent"
